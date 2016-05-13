@@ -1,2 +1,2 @@
 This is first right to left pure css menu, created for right to left language such as Persian, Arabic and ...
-you can see full example in [this address](http://digiseo.ir).
+this is best tool for making seo friendly your menu and navigation.
